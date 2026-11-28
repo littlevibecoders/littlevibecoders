@@ -21,7 +21,7 @@ Each project from the channel gets its own repo, with:
 |---|---|---|
 | 🎄 [Christmas Countdown](https://github.com/littlevibecoders/esp32-christmas-countdown) | A round screen that counts the days, hours and minutes to Christmas. [Install it from your browser!](https://littlevibecoders.github.io/esp32-christmas-countdown/) 📺 [Watch the video](https://youtu.be/CF8-zAu45yo) | Waveshare ESP32-S3 1.43" AMOLED |
 | 🐰 [Peter Rabbit Game Computer](https://github.com/littlevibecoders/raspberry-pi-peter-rabbit-game) | A touchscreen computer built from a Raspberry Pi, plus a hide-and-seek game made by talking to AI. [Play it in your browser!](https://littlevibecoders.github.io/raspberry-pi-peter-rabbit-game/) 📺 [Watch the video](https://youtu.be/-cgP8JJCQWE) | Raspberry Pi 4 + 7" touchscreen |
-| 🐱 [Bitty the Pet Cat](https://github.com/littlevibecoders/microbit-pet-cat) | A micro:bit pet that purrs, hisses, boings when you clap and falls asleep when you lay it down, in a 3D-printed cat body the AI designed. [Download the program!](https://github.com/littlevibecoders/microbit-pet-cat/releases/latest/download/bitty.hex) | BBC micro:bit V2 |
+| 🐱 [Bitty the Pet Cat](https://github.com/littlevibecoders/microbit-pet-cat) | A micro:bit pet that purrs, hisses, boings when you clap and falls asleep when you lay it down, in a 3D-printed cat body the AI designed. [Download the program!](https://github.com/littlevibecoders/microbit-pet-cat/releases/latest/download/bitty.hex) 🖨️ [Print it from MakerWorld](https://makerworld.com/en/@lilvibecoders) | BBC micro:bit V2 |
 
 ## 👪 For grown-ups
 
